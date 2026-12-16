@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="690" viewBox="0 0 1200 690" role="img" aria-labelledby="title desc">
+  <title id="title">CampusHub use case diagram</title>
+  <desc id="desc">UML use case diagram with Student and Event Organizer actors and their CampusHub actions.</desc>
+  <defs><style>
+    .small{font:500 16px Arial,sans-serif;fill:#59657a}.actor{stroke:#5964b8;stroke-width:5;stroke-linecap:round;fill:none}.assoc{stroke:#9299ad;stroke-width:2.4;fill:none}.system{fill:#fbfaff;stroke:#b9b1e7;stroke-width:3}.use{fill:#fff;stroke:#7969cf;stroke-width:2.4}.actorName{font:700 19px Arial,sans-serif;fill:#28344a}.systemTitle{font:700 23px Arial,sans-serif;fill:#5748a8;letter-spacing:1px}.useText{font:600 18px Arial,sans-serif;fill:#26324a}
+  </style></defs>
+  <rect width="1200" height="690" rx="22" fill="#fff"/>
+  <rect class="system" x="195" y="62" width="810" height="566" rx="18"/>
+  <text class="systemTitle" x="600" y="105" text-anchor="middle">CAMPUSHUB SYSTEM</text>
+  <g class="assoc">
+    <path d="M130 245 L275 185"/><path d="M130 245 L275 282"/><path d="M130 245 L275 379"/><path d="M130 245 L275 476"/><path d="M130 245 L275 570"/>
+    <path d="M1070 245 L925 220"/><path d="M1070 245 L925 380"/><path d="M1070 245 L925 540"/>
+  </g>
+  <g class="actor"><circle cx="130" cy="170" r="24"/><path d="M130 194 L130 285 M85 225 L175 225 M130 285 L88 345 M130 285 L172 345"/></g>
+  <text class="actorName" x="130" y="382" text-anchor="middle">Student</text><text class="small" x="130" y="407" text-anchor="middle">(primary user)</text>
+  <g class="actor"><circle cx="1070" cy="170" r="24"/><path d="M1070 194 L1070 285 M1025 225 L1115 225 M1070 285 L1028 345 M1070 285 L1112 345"/></g>
+  <text class="actorName" x="1070" y="382" text-anchor="middle">Event Organizer</text><text class="small" x="1070" y="407" text-anchor="middle">(club / society)</text>
+  <g>
+    <ellipse class="use" cx="425" cy="185" rx="150" ry="36"/><text class="useText" x="425" y="192" text-anchor="middle">Browse events</text>
+    <ellipse class="use" cx="425" cy="282" rx="150" ry="36"/><text class="useText" x="425" y="289" text-anchor="middle">Search and filter events</text>
+    <ellipse class="use" cx="425" cy="379" rx="150" ry="36"/><text class="useText" x="425" y="386" text-anchor="middle">View event details</text>
+    <ellipse class="use" cx="425" cy="476" rx="150" ry="36"/><text class="useText" x="425" y="483" text-anchor="middle">Register for an event</text>
+    <ellipse class="use" cx="425" cy="570" rx="150" ry="36"/><text class="useText" x="425" y="577" text-anchor="middle">View confirmation</text>
+  </g>
+  <g>
+    <ellipse class="use" cx="775" cy="220" rx="150" ry="36"/><text class="useText" x="775" y="227" text-anchor="middle">Publish a new event</text>
+    <ellipse class="use" cx="775" cy="380" rx="150" ry="36"/><text class="useText" x="775" y="387" text-anchor="middle">View created events</text>
+    <ellipse class="use" cx="775" cy="540" rx="150" ry="36"/><text class="useText" x="775" y="547" text-anchor="middle">Delete a created event</text>
+  </g>
+  <text x="600" y="660" text-anchor="middle" class="small">Associations show which functions each actor can initiate.</text>
+</svg>
